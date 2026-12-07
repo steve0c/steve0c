@@ -9,11 +9,11 @@
 
 Find out more about me & connect with me here:
 
-- 👀 I’m interested in DevOps | Cloud Engineering
-- 🌱 I’m currently learning Linux, AWS, Python, Docker, and Terraform
-- 💞️ I’m looking to collaborate on anything that involves DevOps | Cloud 
+- 👀 DevOps | Cloud Engineering
+- 🌱 Linux, AWS, Python, Docker, and Terraform
+- 💞️ Collaborate on anything that involves DevOps | Cloud 
 - 📫 How to reach me: www.linkedin.com/in/stephencleary-devops
-- 📝 I regularly write articles on [https://medium.com/@stepencleary](https://medium.com/@stepencleary)
+- 📝 Articles on [https://medium.com/@stepencleary](https://medium.com/@stepencleary)
 - 🛠️ Some of my hobbies include: 🌎Traveling ☕Drinking too much coffee 🎬Binge watching random Youtube videos 🧑‍🤝‍🧑People watching 
 
 
